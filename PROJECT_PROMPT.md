@@ -134,5 +134,3 @@ Perfect for job seekers who want to:
 - Generate customized cover letters quickly
 - Track progress and conversion rates
 - Make data-driven decisions about applications
-
-Please provide a clear, professional explanation suitable for an interview setting.
